@@ -8,4 +8,72 @@
     box-sizing: border-box;
 }
 
+/* Header layout */
+.site-header {
+    position: sticky; /* keeps the header at the top */
+    top: 0;
+    width: 100%;
+    background: #ffffff;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+}
 
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* nav group left, icons group right */
+    width: 100%;
+    padding: 0; /* flush to edges */
+}
+
+/* Main nav expands to fill available space so its items can be spaced evenly inside it */
+.main-nav {
+    flex: 1 1 auto; /* take remaining horizontal space */
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around; /* evenly space items inside the nav area */
+    align-items: center;
+    width: 100%;
+    padding: 0.6rem 0; /* vertical touch area for nav items */
+    margin: 0;
+}
+
+.main-nav a {
+    color: #111;
+    text-decoration: none;
+    font-weight: 500;
+    display: block;
+    padding: 0 0.5rem;
+}
+
+/* Right icons group is flush to the right edge; items spaced evenly inside */
+.right-icons {
+    display: flex;
+    align-items: center;
+    justify-content: space-around; /* evenly space icons inside their box */
+    gap: 0.75rem;
+    padding: 0.4rem 0.75rem; /* give clickable area without moving inward */
+}
+
+.right-icons .icon {
+    text-decoration: none;
+    font-size: 1.05rem;
+    color: #111;
+    display: inline-flex;
+    align-items: center;
+}
+
+/* Ensure the first and last interactive elements sit at the viewport edges when appropriate */
+/* Remove any default body margin (already reset), but keep this in case of future resets */
+body {
+    margin: 0;
+}
+
+/* Small responsive tweaks */
+@media (max-width: 540px) {
+    .main-nav ul { font-size: 0.95rem; }
+    .right-icons { gap: 0.5rem; padding-right: 0.5rem; }
+}
