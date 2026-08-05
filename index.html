@@ -3,10 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="assets/css/main.css">
-    <title>Document</title>
+    <link rel="stylesheet" href="assets/main.css">
+    <title>Sticky Header Layout</title>
 </head>
 <body>
-    
+    <header class="site-header">
+        <div class="header-inner">
+            <nav class="main-nav" aria-label="Primary">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Explore</a></li>
+                    <li><a href="#">Subscriptions</a></li>
+                    <li><a href="#">Library</a></li>
+                </ul>
+            </nav>
+
+            <div class="right-icons" aria-hidden="false">
+                <a href="#" class="icon">🔔</a>
+                <a href="#" class="icon">🔍</a>
+                <a href="#" class="icon">⚙️</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section style="padding:2rem;">
+            <h1>Page Content</h1>
+            <p>Scroll to see the sticky header remain at the top.</p>
+            <div style="height:2000px; background:linear-gradient(#fff,#f3f3f3); margin-top:1rem;"></div>
+        </section>
+    </main>
 </body>
 </html>
