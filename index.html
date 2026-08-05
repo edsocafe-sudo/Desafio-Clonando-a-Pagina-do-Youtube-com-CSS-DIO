@@ -7,33 +7,7 @@
     <title>Desafio Clone Youtube DIO</title>
 </head>
 <body>
-    <!-- <div class="container">
-        <div class="flex-iten">
-            <nav class="navbar" role="navigation" aria-label="Main navigation">
-                <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="hamburger-menu" aria-controls="menu" aria-expanded="false" >
-                <label for="menu-toggle" id="hamburger" class="menu-icon" aria-label="Open menu" aria-hidden="true">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </label>
-
-                <ul class="menu">
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">Trending</a></li>
-                    <li><a href="#">Subscriptions</a></li>
-                </ul>
-            </nav>
-           
-        </div>
-        <div class="flex-iten">
-            <main>
-                <h1>Welcome to the YouTube Clone</h1>
-                <p>This is a simple clone of the YouTube homepage using HTML and CSS.</p>
-            </main>
-        </div>
-    </div> -->
-    <main>
-        <header>
+    <header>
             <div class="container">
                 <div class="flex-iten">
                     <div class="container">
@@ -82,13 +56,14 @@
                 </div>
             </div>"
         </header>
-        <section id="main-content">
-            <div class="container" id="video-container">
-                <div class="video-card">
-                    <img src="assets/img/video_thunbnail.png" title="YouTube video player" >
-                    <h1>Semana Front-end | Dia 01: Construindo uma Landing Page no Mundo Invertido com HTML e CSS</h1>
-                    <div class="video-info">
-                        
+    <div class="container">
+        <main class="container">    
+            <section id="main-content">
+                <div class="" id="video-container">
+                    <div class="video-card">
+                        <img src="assets/img/video_thunbnail.png" title="YouTube video player" >
+                        <h1>Semana Front-end | Dia 01: Construindo uma Landing Page no Mundo Invertido com HTML e CSS</h1>
+                    <div class="video-info">  
                         <div class="channel-info">
                             <img src="assets\img\chanel_pic.jpg" alt="channel profile picture" class="channel-profile-pic">
                             <div>
@@ -97,20 +72,20 @@
                             </div>
                         </div>
                         <button class="subscribe-button">Inscrever-se</button>
-                        <div id="likes"  >
+                        <div class="container"  >
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M7 22H4C3.46957 22 2.96086 21.7893 2.58579 21.4142C2.21071 21.0391 2 20.5304 2 20V13C2 12.4696 2.21071 11.9609 2.58579 11.5858C2.96086 11.2107 3.46957 11 4 11H7M14 9V5C14 4.20435 13.6839 3.44129 13.1213 2.87868C12.5587 2.31607 11.7956 2 11 2L7 11V22H18.28C18.7623 22.0055 19.2304 21.8364 19.5979 21.524C19.9654 21.2116 20.2077 20.7769 20.28 20.3L21.66 11.3C21.7035 11.0134 21.6842 10.7207 21.6033 10.4423C21.5225 10.1638 21.3821 9.90629 21.1919 9.68751C21.0016 9.46873 20.7661 9.29393 20.5016 9.17522C20.2371 9.0565 19.9499 8.99672 19.66 9H14Z" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
                             </svg>
 
                         <p>2 mil</p>
                     </div>                  
-                        <div id="dislikes"  >
+                        <div class="container"  >
                             <svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M15.1826 0.500361H17.8526C18.4186 0.490352 18.9685 0.688497 19.3981 1.05718C19.8276 1.42586 20.1068 1.93942 20.1826 2.50036V9.50036C20.1068 10.0613 19.8276 10.5749 19.3981 10.9435C18.9685 11.3122 18.4186 11.5104 17.8526 11.5004H15.1826M8.18265 13.5004V17.5004C8.18265 18.296 8.49872 19.0591 9.06133 19.6217C9.62394 20.1843 10.387 20.5004 11.1826 20.5004L15.1826 11.5004V0.500361H3.90265C3.42032 0.494909 2.95227 0.663956 2.58474 0.976355C2.21721 1.28875 1.97497 1.72346 1.90265 2.20036L0.522648 11.2004C0.47914 11.487 0.498473 11.7797 0.579308 12.0581C0.660143 12.3365 0.800545 12.5941 0.990789 12.8128C1.18103 13.0316 1.41657 13.2064 1.68108 13.3251C1.94558 13.4439 2.23274 13.5036 2.52265 13.5004H8.18265Z" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
                             </svg>
                             <p>Não Gostei</p>
                         </div>
-                        <div id="share"  >
+                        <div class="container"  >
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M18 8C19.6569 8 21 6.65685 21 5C21 3.34315 19.6569 2 18 2C16.3431 2 15 3.34315 15 5C15 6.65685 16.3431 8 18 8Z" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M6 15C7.65685 15 9 13.6569 9 12C9 10.3431 7.65685 9 6 9C4.34315 9 3 10.3431 3 12C3 13.6569 4.34315 15 6 15Z" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
@@ -120,7 +95,7 @@
                             </svg>
                             <p>Compartilhar</p>
                         </div>
-                        <div id="save"  >
+                        <div class="container"  >
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M7 10L12 15L17 10" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
@@ -128,17 +103,19 @@
                             <p>Download</p>                      
                         </div>
                 </div>
-                <!-- Repeat the video-card div for more videos -->
-            </div>
-            <h2>
-                28.418 visualizações  Transmitido ao vivo em 23 ago. de 2022
-            </h2>
-            <p>
-                Inicie uma aventura imersiva no mundo do Front-end com HTML e CSS. Para isso, criaremos uma landing page com a temática da série Stranger Things, a qual contará com a implementação de um theme switcher (light e dark) para explorarmos os mistérios do mundo invertido.
-            </p>
-            <aside class="sidebar">
-                <div class="recommended-video"> 
-                    <div class="video_recomedation_thumbnail"></div>
+                </div>
+                <h2>
+                    28.418 visualizações  Transmitido ao vivo em 23 ago. de 2022
+                </h2>
+                <p class="video-description">
+                    Inicie uma aventura imersiva no mundo do Front-end com HTML e CSS. Para isso, criaremos uma landing page com a temática da série Stranger Things, a qual contará com a implementação de um theme switcher (light e dark) para explorarmos os mistérios do mundo invertido.
+                </p>
+            
+            </section>
+        </main>
+        <aside class="sidebar">
+        <div class="recommended-video container" > 
+                    <img src="assets/img/thumb_1.png" class="video_recomedation_thumbnail">
                     <div>
                         <div class="video_recomedation_title">Geração Tech Unimed - BH - Ciência de Dados</div>
                         <div class="video_recomedation_channel">DigitalInnovationOne</div>
@@ -146,8 +123,8 @@
                     </div>
                 </div>
                 <!--  -->
-                 <div class="recommended-video"> 
-                    <div class="video_recomedation_thumbnail"></div>
+                 <div class="recommended-video container"> 
+                    <img src="assets/img/thumb_1.png" class="video_recomedation_thumbnail">
                     <div>
                         <div class="video_recomedation_title">Geração Tech Unimed - BH - Ciência de Dados</div>
                         <div class="video_recomedation_channel">DigitalInnovationOne</div>
@@ -155,23 +132,28 @@
                     </div>
                 </div>
                 <!--  -->
-                 <div class="recommended-video"> 
-                    <div class="video_recomedation_thumbnail"></div>
+                <div class="recommended-video container"> 
+                    <img src="assets/img/thumb_1.png" class="video_recomedation_thumbnail">
                     <div>
                         <div class="video_recomedation_title">Geração Tech Unimed - BH - Ciência de Dados</div>
                         <div class="video_recomedation_channel">DigitalInnovationOne</div>
                         <div class="video_recomedation_views">2,1 mil visualizações Transmitido há 2 dias</div>
                     </div>
+                    
                 </div>
                 </div>
-                    </div>
-                </div>
+        </div>
+    </div>
                 <!-- Repeat the recommended-video div for more recommended videos -->
 
-            </aside>
-
-        </section>
-    </main>
-
+    </aside>
+    </div>
+        <footer>
+            <div class="container">
+                <p>&copy; 2023 Desafio Clone Youtube DIO. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+     
+    
 </body>
 </html>
